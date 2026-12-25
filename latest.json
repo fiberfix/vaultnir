@@ -1,0 +1,15 @@
+{
+  "version": "1.3.1",
+  "nas": {
+    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.3.1/Vaultnir-NAS-Setup.exe",
+    "sha256": "e86ba7fe7b06d9e3a8ce93859c8e9fdbbfd6a13480980a3e60dc1a872c5a32a9",
+    "size": 5858391,
+    "sig": "W1lkVOfgkV9XUvZ57Jk/bCgYz3PsvUBFlEDExoGe/tnI18jg+lhi1tKVe55/9j4WJhtPQrgk0eF/9Ho2gZPmCQ=="
+  },
+  "backup": {
+    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.3.1/Vaultnir-Backup-Setup.exe",
+    "sha256": "7d5457f3fb39b79385f080b450f5ee41d5dd480beed2fb809a2998c81bf025cb",
+    "size": 2845466,
+    "sig": "Xkvrfp//QNnyaopWVoRz1sDqxd8rLpvtjX2FavN27uqXDgbizvfYcUY6gT8mmKsTWP2IsSUNOYq7gQIX6epLCA=="
+  }
+}
