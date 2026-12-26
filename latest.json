@@ -1,15 +1,15 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "nas": {
-    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.5.0/Vaultnir-NAS-Setup.exe",
-    "sha256": "a6aab590963f96f50cedf7e786694d54d1ce0ec643f0426c3cdd64d7d72ff3d6",
-    "size": 5964120,
-    "sig": "/McMuBB89ntwn2ZwaZqe3qbb4GvJz/TdmOnNdReqZhfBssueOD5YJMIUPzxp/27smJXcj2PBbZ5h4b1cYh30AA=="
+    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.6.0/Vaultnir-NAS-Setup.exe",
+    "sha256": "ed64b862b4911e1ed733ad5dd6f2c942ff7255ed636ce963cb9a3655f020b596",
+    "size": 5966614,
+    "sig": "kLFIJ+KELQBkt8I6HJx+uwiZnuJ+cO7AVh5dyOi+v6MwFiRgUUfnMqWL7Jdm6A40jRHoZMCeC88r605dL3UwAg=="
   },
   "backup": {
-    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.5.0/Vaultnir-Backup-Setup.exe",
-    "sha256": "9edf672059d820a96014e7bb28782cdfe527687c5bf4f20de5f10623191a15d4",
-    "size": 2886091,
-    "sig": "bSPofO34xbnAR6dlp1/Cf3bq2+2yyoEyavdW/nIDtME387KGowo3YKaVKUtMGPIdG0fqhpv/jANQhvyFvXNWAg=="
+    "url": "https://github.com/fiberfix/vaultnir/releases/download/v1.6.0/Vaultnir-Backup-Setup.exe",
+    "sha256": "404e88811225d6dcefed8a15c499a4baecf5dc28e75400cade6a694ceccca3f7",
+    "size": 2888634,
+    "sig": "HC/VYepHhC8fhi47qZUSxtooZc2wpg9Vz0mdH5cqdgDcQANgx7o7TYOlcMWHmfdy05btmU6P+xhn1nTeHnuLBg=="
   }
 }
